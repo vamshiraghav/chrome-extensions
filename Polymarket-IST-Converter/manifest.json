@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Polymarket Time Converter (ET to IST)",
+  "version": "2.0",
+  "description": "Automatically converts ET times to IST with a toggle switch.",
+  "permissions": ["storage"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.polymarket.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
